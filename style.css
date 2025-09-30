@@ -1,0 +1,136 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  color: white;
+  background-color: rgb(0, 2, 8);
+  background-image: url(bg2.png);
+  background-position: -300px 100px;
+  background-repeat: no-repeat;
+  background-size: 1000px 1000px;
+    
+.header{
+   
+ background-color: rgb(0, 2, 8);
+     padding: 5vh 2vw;
+ 
+ 
+  
+}
+.nav{
+     display: flex;
+    align-items: center;
+       gap: 5vw;
+       width: 70%;
+        border: 0.001px solid rgb(136, 132, 132);
+        padding: 2vh 2vw;
+        margin: 0 auto;
+        border-radius: 2.5rem;
+        background-color: black;
+}
+.heading{
+   width: 10rem;
+}
+#search:focus{
+    border: 0;
+    outline: none;
+}
+.search-container{
+    display: flex;
+    align-items: center;
+    gap: 0.5vw;
+}
+#search{
+    background-color: #fff0f3;
+    width: 15vw;
+    /* height: 5vh; */
+    border-radius: .25rem;
+    border: 0;
+    outline: none;
+    /* font-size: 1.2rem; */
+    padding: .5vh .25vw;
+}
+#search-btn{
+    border: 0;
+    outline: none;
+    background-color:#ff8fa3;
+    padding: .5vh 1vw;
+    border-radius: .25rem;
+    
+}
+.container{
+    
+  
+   padding: 0vh 16vw;
+  
+}
+.weather-container{
+    /* min-height: 100vh; */
+  
+    padding:0vh 2vw;
+    display: flex;
+    flex-direction: column;
+    /* align-items:center; */
+    /* justify-content: space-between; */
+    gap: 5vh;
+    border-radius: .5rem;
+
+}
+.weather-top{
+    display: flex;
+    gap: 10vh;
+    /* align-items: center; */
+    flex-direction: column;
+}
+.fa-sun{
+    font-size: 5rem;
+    color: yellow;
+}
+.weather-top-left-top{
+    display: flex;
+    font-size: 3rem;
+    gap: 2vw;
+}
+#tem-feels{
+    font-size: 1.5rem;
+}
+.weather-bottom{
+ display: flex;
+
+ /* border: 0.25px solid rgb(121, 124, 51); */
+ justify-content: space-between;
+ padding: 2vh 2vw;
+ border-radius: 0.5rem;
+
+}
+.fa-cloud-sun-rain,.fa-cloud-sun.fa-moon{
+    color: yellow;
+}
+/* @media(max-width:415px){
+
+ .weather-bottom{
+    flex-direction: column;
+    gap: 2vh;
+    padding: 1vh 2vw;
+   
+ }
+ .weather-bottom div{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+ }
+
+} */
+@media(max-width:700px){
+    .nav{
+        width: 100%;
+    }
+    .container{
+        padding: 2vh 2vw;
+    }
+}
